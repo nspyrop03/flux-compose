@@ -82,5 +82,9 @@ COPY --chown=fluxuser:fluxuser \
     ./cosched_config/config.toml \
     ./cosched_config/simple-socket.jgf \
     ./cosched_config/cluster.jgf \
+    ./cosched_config/numa_cluster.jgf \
+    ./cosched_config/ccx_cluster.jgf \
+    ./cosched_config/numa_config.toml \
+    ./cosched_config/ccx_config.toml \
     ./
 ENTRYPOINT /bin/bash /home/fluxuser/entrypoint.sh

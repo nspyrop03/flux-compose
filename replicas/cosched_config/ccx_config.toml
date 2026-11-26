@@ -1,0 +1,13 @@
+[coscheduling-cpu]
+allowed = true
+resource_type = "numanode"
+n_way = 2
+waste_threshold = 0.0
+
+[resource]
+scheduling = "/home/fluxuser/ccx_cluster.jgf"
+noverify = true
+
+[[resource.config]]
+hosts = "replicas-node-[1-4]"
+cores = "0-3"

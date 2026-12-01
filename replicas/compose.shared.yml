@@ -1,0 +1,14 @@
+services:
+  node:
+    volumes:
+      - type: bind
+        source: ./shared
+        target: /work
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./shared/resources.toml
+        target: /etc/flux/config/site-resources.toml
+        read_only: true
+        bind:
+          create_host_path: false

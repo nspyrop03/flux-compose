@@ -1,0 +1,16 @@
+[resource]
+path = "/work/R.json"
+scheduling = "/work/scheduling-full.jgf"
+exclude = "replicas-node-1"
+noverify = true
+
+[sched-fluxion-qmanager]
+queue-policy = "easy"
+
+[sched-fluxion-resource]
+traverser = "flexible_argilos"
+emit-nslots = true
+match-policy = "lonode"
+
+[sched-fluxion-resource.argilos]
+b = 8.0

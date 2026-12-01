@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "resources": [
+    {"type": "xor_slot", "count": 128, "label": "default", "with": [{"type": "core", "count": 1}]},
+    {"type": "xor_slot", "count": 256, "label": "default", "with": [{"type": "core", "count": 1}]},
+    {"type": "xor_slot", "count": 384, "label": "default", "with": [{"type": "core", "count": 1}]}
+  ],
+  "tasks": [
+    {"command": ["/bin/sleep", "5"], "slot": "default", "count": {"total": 1}}
+  ],
+  "attributes": {
+    "system": {
+      "duration": 30,
+      "parallelism": 2.0,
+      "shell": {
+        "options": {
+            "cpu-affinity": "off",
+            "per-resource": {"type": "node", "count": 1}
+        }
+      }
+    }
+  }
+}

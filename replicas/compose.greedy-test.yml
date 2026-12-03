@@ -1,0 +1,5 @@
+services:
+  node:
+    volumes:
+      - ./shared:/work:ro
+      - ./shared/greedy-test.toml:/etc/flux/config/site-greedy-test.toml:ro

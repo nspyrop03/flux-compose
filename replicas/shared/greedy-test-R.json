@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "execution": {
+    "R_lite": [
+      {
+        "rank": "0-3",
+        "children": {
+          "core": "0-7"
+        }
+      }
+    ],
+    "nodelist": [
+      "replicas-node-1",
+      "replicas-node-2",
+      "replicas-node-3",
+      "replicas-node-4"
+    ]
+  }
+}

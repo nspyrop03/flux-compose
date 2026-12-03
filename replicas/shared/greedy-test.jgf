@@ -1,0 +1,990 @@
+{
+  "graph": {
+    "nodes": [
+      {
+        "id": "0",
+        "metadata": {
+          "type": "cluster",
+          "name": "cluster0",
+          "id": 0,
+          "uniq_id": 0,
+          "rank": -1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0"
+          }
+        }
+      },
+      {
+        "id": "1",
+        "metadata": {
+          "type": "node",
+          "name": "replicas-node-1",
+          "id": 0,
+          "uniq_id": 1,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1"
+          }
+        }
+      },
+      {
+        "id": "2",
+        "metadata": {
+          "type": "numanode",
+          "name": "numanode0",
+          "id": 0,
+          "uniq_id": 2,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode0"
+          }
+        }
+      },
+      {
+        "id": "3",
+        "metadata": {
+          "type": "core",
+          "name": "core0",
+          "id": 0,
+          "uniq_id": 3,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode0/core0"
+          }
+        }
+      },
+      {
+        "id": "4",
+        "metadata": {
+          "type": "core",
+          "name": "core1",
+          "id": 1,
+          "uniq_id": 4,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode0/core1"
+          }
+        }
+      },
+      {
+        "id": "5",
+        "metadata": {
+          "type": "core",
+          "name": "core2",
+          "id": 2,
+          "uniq_id": 5,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode0/core2"
+          }
+        }
+      },
+      {
+        "id": "6",
+        "metadata": {
+          "type": "core",
+          "name": "core3",
+          "id": 3,
+          "uniq_id": 6,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode0/core3"
+          }
+        }
+      },
+      {
+        "id": "7",
+        "metadata": {
+          "type": "numanode",
+          "name": "numanode1",
+          "id": 1,
+          "uniq_id": 7,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode1"
+          }
+        }
+      },
+      {
+        "id": "8",
+        "metadata": {
+          "type": "core",
+          "name": "core4",
+          "id": 4,
+          "uniq_id": 8,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode1/core4"
+          }
+        }
+      },
+      {
+        "id": "9",
+        "metadata": {
+          "type": "core",
+          "name": "core5",
+          "id": 5,
+          "uniq_id": 9,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode1/core5"
+          }
+        }
+      },
+      {
+        "id": "10",
+        "metadata": {
+          "type": "core",
+          "name": "core6",
+          "id": 6,
+          "uniq_id": 10,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode1/core6"
+          }
+        }
+      },
+      {
+        "id": "11",
+        "metadata": {
+          "type": "core",
+          "name": "core7",
+          "id": 7,
+          "uniq_id": 11,
+          "rank": 0,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-1/numanode1/core7"
+          }
+        }
+      },
+      {
+        "id": "12",
+        "metadata": {
+          "type": "node",
+          "name": "replicas-node-2",
+          "id": 1,
+          "uniq_id": 12,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2"
+          }
+        }
+      },
+      {
+        "id": "13",
+        "metadata": {
+          "type": "numanode",
+          "name": "numanode0",
+          "id": 0,
+          "uniq_id": 13,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode0"
+          }
+        }
+      },
+      {
+        "id": "14",
+        "metadata": {
+          "type": "core",
+          "name": "core0",
+          "id": 0,
+          "uniq_id": 14,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode0/core0"
+          }
+        }
+      },
+      {
+        "id": "15",
+        "metadata": {
+          "type": "core",
+          "name": "core1",
+          "id": 1,
+          "uniq_id": 15,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode0/core1"
+          }
+        }
+      },
+      {
+        "id": "16",
+        "metadata": {
+          "type": "core",
+          "name": "core2",
+          "id": 2,
+          "uniq_id": 16,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode0/core2"
+          }
+        }
+      },
+      {
+        "id": "17",
+        "metadata": {
+          "type": "core",
+          "name": "core3",
+          "id": 3,
+          "uniq_id": 17,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode0/core3"
+          }
+        }
+      },
+      {
+        "id": "18",
+        "metadata": {
+          "type": "numanode",
+          "name": "numanode1",
+          "id": 1,
+          "uniq_id": 18,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode1"
+          }
+        }
+      },
+      {
+        "id": "19",
+        "metadata": {
+          "type": "core",
+          "name": "core4",
+          "id": 4,
+          "uniq_id": 19,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode1/core4"
+          }
+        }
+      },
+      {
+        "id": "20",
+        "metadata": {
+          "type": "core",
+          "name": "core5",
+          "id": 5,
+          "uniq_id": 20,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode1/core5"
+          }
+        }
+      },
+      {
+        "id": "21",
+        "metadata": {
+          "type": "core",
+          "name": "core6",
+          "id": 6,
+          "uniq_id": 21,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode1/core6"
+          }
+        }
+      },
+      {
+        "id": "22",
+        "metadata": {
+          "type": "core",
+          "name": "core7",
+          "id": 7,
+          "uniq_id": 22,
+          "rank": 1,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-2/numanode1/core7"
+          }
+        }
+      },
+      {
+        "id": "23",
+        "metadata": {
+          "type": "node",
+          "name": "replicas-node-3",
+          "id": 2,
+          "uniq_id": 23,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3"
+          }
+        }
+      },
+      {
+        "id": "24",
+        "metadata": {
+          "type": "numanode",
+          "name": "numanode0",
+          "id": 0,
+          "uniq_id": 24,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode0"
+          }
+        }
+      },
+      {
+        "id": "25",
+        "metadata": {
+          "type": "core",
+          "name": "core0",
+          "id": 0,
+          "uniq_id": 25,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode0/core0"
+          }
+        }
+      },
+      {
+        "id": "26",
+        "metadata": {
+          "type": "core",
+          "name": "core1",
+          "id": 1,
+          "uniq_id": 26,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode0/core1"
+          }
+        }
+      },
+      {
+        "id": "27",
+        "metadata": {
+          "type": "core",
+          "name": "core2",
+          "id": 2,
+          "uniq_id": 27,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode0/core2"
+          }
+        }
+      },
+      {
+        "id": "28",
+        "metadata": {
+          "type": "core",
+          "name": "core3",
+          "id": 3,
+          "uniq_id": 28,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode0/core3"
+          }
+        }
+      },
+      {
+        "id": "29",
+        "metadata": {
+          "type": "numanode",
+          "name": "numanode1",
+          "id": 1,
+          "uniq_id": 29,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode1"
+          }
+        }
+      },
+      {
+        "id": "30",
+        "metadata": {
+          "type": "core",
+          "name": "core4",
+          "id": 4,
+          "uniq_id": 30,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode1/core4"
+          }
+        }
+      },
+      {
+        "id": "31",
+        "metadata": {
+          "type": "core",
+          "name": "core5",
+          "id": 5,
+          "uniq_id": 31,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode1/core5"
+          }
+        }
+      },
+      {
+        "id": "32",
+        "metadata": {
+          "type": "core",
+          "name": "core6",
+          "id": 6,
+          "uniq_id": 32,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode1/core6"
+          }
+        }
+      },
+      {
+        "id": "33",
+        "metadata": {
+          "type": "core",
+          "name": "core7",
+          "id": 7,
+          "uniq_id": 33,
+          "rank": 2,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-3/numanode1/core7"
+          }
+        }
+      },
+      {
+        "id": "34",
+        "metadata": {
+          "type": "node",
+          "name": "replicas-node-4",
+          "id": 3,
+          "uniq_id": 34,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4"
+          }
+        }
+      },
+      {
+        "id": "35",
+        "metadata": {
+          "type": "numanode",
+          "name": "numanode0",
+          "id": 0,
+          "uniq_id": 35,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode0"
+          }
+        }
+      },
+      {
+        "id": "36",
+        "metadata": {
+          "type": "core",
+          "name": "core0",
+          "id": 0,
+          "uniq_id": 36,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode0/core0"
+          }
+        }
+      },
+      {
+        "id": "37",
+        "metadata": {
+          "type": "core",
+          "name": "core1",
+          "id": 1,
+          "uniq_id": 37,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode0/core1"
+          }
+        }
+      },
+      {
+        "id": "38",
+        "metadata": {
+          "type": "core",
+          "name": "core2",
+          "id": 2,
+          "uniq_id": 38,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode0/core2"
+          }
+        }
+      },
+      {
+        "id": "39",
+        "metadata": {
+          "type": "core",
+          "name": "core3",
+          "id": 3,
+          "uniq_id": 39,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode0/core3"
+          }
+        }
+      },
+      {
+        "id": "40",
+        "metadata": {
+          "type": "numanode",
+          "name": "numanode1",
+          "id": 1,
+          "uniq_id": 40,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode1"
+          }
+        }
+      },
+      {
+        "id": "41",
+        "metadata": {
+          "type": "core",
+          "name": "core4",
+          "id": 4,
+          "uniq_id": 41,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode1/core4"
+          }
+        }
+      },
+      {
+        "id": "42",
+        "metadata": {
+          "type": "core",
+          "name": "core5",
+          "id": 5,
+          "uniq_id": 42,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode1/core5"
+          }
+        }
+      },
+      {
+        "id": "43",
+        "metadata": {
+          "type": "core",
+          "name": "core6",
+          "id": 6,
+          "uniq_id": 43,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode1/core6"
+          }
+        }
+      },
+      {
+        "id": "44",
+        "metadata": {
+          "type": "core",
+          "name": "core7",
+          "id": 7,
+          "uniq_id": 44,
+          "rank": 3,
+          "unit": "count",
+          "paths": {
+            "containment": "/cluster0/replicas-node-4/numanode1/core7"
+          }
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "0",
+        "target": "1",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "1",
+        "target": "2",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "2",
+        "target": "3",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "2",
+        "target": "4",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "2",
+        "target": "5",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "2",
+        "target": "6",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "1",
+        "target": "7",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "7",
+        "target": "8",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "7",
+        "target": "9",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "7",
+        "target": "10",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "7",
+        "target": "11",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "0",
+        "target": "12",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "12",
+        "target": "13",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "13",
+        "target": "14",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "13",
+        "target": "15",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "13",
+        "target": "16",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "13",
+        "target": "17",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "12",
+        "target": "18",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "18",
+        "target": "19",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "18",
+        "target": "20",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "18",
+        "target": "21",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "18",
+        "target": "22",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "0",
+        "target": "23",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "23",
+        "target": "24",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "24",
+        "target": "25",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "24",
+        "target": "26",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "24",
+        "target": "27",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "24",
+        "target": "28",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "23",
+        "target": "29",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "29",
+        "target": "30",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "29",
+        "target": "31",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "29",
+        "target": "32",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "29",
+        "target": "33",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "0",
+        "target": "34",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "34",
+        "target": "35",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "35",
+        "target": "36",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "35",
+        "target": "37",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "35",
+        "target": "38",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "35",
+        "target": "39",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "34",
+        "target": "40",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "40",
+        "target": "41",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "40",
+        "target": "42",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "40",
+        "target": "43",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      },
+      {
+        "source": "40",
+        "target": "44",
+        "metadata": {
+          "subsystem": "containment",
+          "relationship": "contains"
+        }
+      }
+    ]
+  }
+}

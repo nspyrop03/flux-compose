@@ -1,0 +1,14 @@
+[resource]
+path = "/work/greedy-test-R.json"
+scheduling = "/work/greedy-test.jgf"
+noverify = true
+
+[coscheduling-cpu]
+allowed = true
+resource_type = "numanode"
+n_way = 2
+waste_threshold = 0.0
+
+[sched-fluxion-resource]
+traverser = "simple"
+match-policy = "greedy-cosched"
